@@ -1,4 +1,4 @@
-import tridentLogo from '../assets/trident-logo.png';
+import logo from '../assets/Logo.png';
 
 interface HeroProps {
   name: string;
@@ -7,11 +7,11 @@ interface HeroProps {
 export default function Hero({ name }: HeroProps) {
   return (
     <section className="relative h-screen w-full overflow-hidden bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center">
-      {/* Trident Logo Background */}
+      {/* Logo Background */}
       <div className="absolute inset-0 flex items-center justify-center opacity-10">
         <img 
-          src={tridentLogo} 
-          alt="Trident" 
+          src={logo} 
+          alt="Logo" 
           className="w-96 h-96 object-contain"
         />
       </div>
