@@ -7,7 +7,7 @@ import StickyCTA from './components/StickyCTA';
 function App() {
   return (
     <div className="min-h-screen bg-white">
-      <Hero name="DR. ANDREW GUTMANN" />
+      <Hero />
       <AthleteGallery />
       <About />
       <div id="contact-form">

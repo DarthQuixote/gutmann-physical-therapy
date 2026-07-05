@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ironFinishImage from '../assets/IronFinish.JPG';
 
 interface AthleteCard {
     id: string;
@@ -24,8 +25,7 @@ const athletes: AthleteCard[] = [
         goal: "Eliminate Knee Pain & Build Bulletproof Miles",
         credentials:
             "DPT movement analysis plus strength programming to keep you running long-term.",
-        imageUrl:
-            "https://images.pexels.com/photos/2524739/pexels-photo-2524739.jpeg?auto=compress&cs=tinysrgb&w=800",
+        imageUrl: ironFinishImage,
     },
     {
         id: "bike",
@@ -64,48 +64,46 @@ export default function AthleteGallery() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
                     {athletes.map((athlete, index) => (
                         <div
+                            key={athlete.id}
                             className={`relative overflow-hidden rounded-2xl cursor-pointer group ${
                                 index % 2 === 0 ? "md:mt-0" : "md:mt-16"
                             }`}
+                            onMouseEnter={() => setHoveredId(athlete.id)}
+                            onMouseLeave={() => setHoveredId(null)}
                         >
-                            <div
-                                key={athlete.id}
-                                className={`relative overflow-hidden rounded-2xl cursor-pointer group`}
-                                onMouseEnter={() => setHoveredId(athlete.id)}
-                                onMouseLeave={() => setHoveredId(null)}
-                            >
-                                <div className="aspect-[4/5] relative">
-                                    <img
-                                        src={athlete.imageUrl}
-                                        alt={athlete.title}
-                                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                                    />
+                            <div className="aspect-[4/5] relative overflow-hidden rounded-2xl bg-emerald-600">
+                                <img
+                                    src={athlete.imageUrl}
+                                    alt={athlete.title}
+                                    className={`w-full h-full object-cover transition-transform duration-700 ${
+                                        athlete.id === "run"
+                                            ? "scale-75 group-hover:scale-105"
+                                            : "group-hover:scale-110"
+                                    }`}
+                                />
 
-                                    <div
-                                        className={`absolute inset-0 bg-[#AAF0D1] mix-blend-multiply transition-opacity duration-500 ${
-                                            hoveredId === athlete.id
-                                                ? "opacity-60"
-                                                : "opacity-0"
-                                        }`}
-                                    />
+                                <div
+                                    className={`absolute inset-0 bg-[#AAF0D1] mix-blend-multiply transition-opacity duration-500 ${
+                                        hoveredId === athlete.id ? "opacity-60" : "opacity-0"
+                                    }`}
+                                />
 
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+                                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
 
-                                    <div className="absolute inset-0 p-8 flex flex-col justify-end">
-                                        <div className="backdrop-blur-sm bg-white/10 px-3 py-1.5 rounded-full border border-white/30 w-fit mb-4">
-                                            <span className="text-white text-sm font-bold tracking-wider">
-                                                {athlete.title}
-                                            </span>
-                                        </div>
-
-                                        <h3 className="text-3xl md:text-4xl font-bold text-white mb-4 leading-tight">
-                                            {athlete.goal}
-                                        </h3>
-
-                                        <p className="text-white/90 text-base leading-relaxed">
-                                            {athlete.credentials}
-                                        </p>
+                                <div className="absolute inset-0 p-8 flex flex-col justify-end">
+                                    <div className="backdrop-blur-sm bg-white/10 px-3 py-1.5 rounded-full border border-white/30 w-fit mb-4">
+                                        <span className="text-white text-sm font-bold tracking-wider">
+                                            {athlete.title}
+                                        </span>
                                     </div>
+
+                                    <h3 className="text-3xl md:text-4xl font-bold text-white mb-4 leading-tight">
+                                        {athlete.goal}
+                                    </h3>
+
+                                    <p className="text-white/90 text-base leading-relaxed">
+                                        {athlete.credentials}
+                                    </p>
                                 </div>
                             </div>
                         </div>
