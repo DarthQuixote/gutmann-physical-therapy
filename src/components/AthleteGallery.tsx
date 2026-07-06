@@ -1,4 +1,5 @@
 import { useState } from "react";
+
 import AthleteDetailPage from "./AthleteDetailPage";
 
 interface AthleteCard {
@@ -25,8 +26,7 @@ const athletes: AthleteCard[] = [
         goal: "Eliminate Knee Pain & Build Bulletproof Miles",
         credentials:
             "DPT movement analysis plus strength programming to keep you running long-term.",
-        imageUrl:
-            "https://images.pexels.com/photos/2524739/pexels-photo-2524739.jpeg?auto=compress&cs=tinysrgb&w=800",
+        imageUrl: ironFinishImage,
     },
     {
         id: "bike",
