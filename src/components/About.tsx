@@ -1,4 +1,5 @@
 import { Award, Bike, Mountain } from 'lucide-react';
+import Rainier from '../assets/Rainier.jpeg';
 
 export default function About() {
   return (
@@ -8,8 +9,8 @@ export default function About() {
           <div className="relative">
             <div className="aspect-[3/4] rounded-2xl overflow-hidden">
               <img
-                src="https://images.pexels.com/photos/1571939/pexels-photo-1571939.jpeg?auto=compress&cs=tinysrgb&w=800"
-                alt="Dr. climbing in the Pacific Northwest"
+                src={Rainier}
+                alt="Running athlete near Mt. Rainier"
                 className="w-full h-full object-cover"
               />
             </div>
