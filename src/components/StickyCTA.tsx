@@ -8,7 +8,7 @@ export default function StickyCTA() {
     <>
       <button
         onClick={() => setIsModalOpen(true)}
-        className="fixed bottom-8 right-8 bg-[#AAF0D1] hover:bg-[#99DFC0] text-gray-900 font-bold py-4 px-6 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-110 z-50 flex items-center gap-2"
+        className="fixed bottom-8 right-8 bg-emerald-500 hover:bg-emerald-600 text-gray-900 font-bold py-4 px-6 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-110 z-50 flex items-center gap-2"
       >
         <Calendar className="w-5 h-5" />
         <span className="hidden md:inline">Schedule Your Performance Audit</span>
@@ -68,7 +68,7 @@ export default function StickyCTA() {
                 </ul>
               </div>
 
-              <div className="p-6 bg-[#AAF0D1]/10 rounded-xl border border-[#AAF0D1]/30">
+              <div className="p-6 bg-emerald-500/10 rounded-xl border border-emerald-500/30">
                 <p className="text-center text-gray-700">
                   <strong>Ready to book?</strong> Contact via the form below or call{' '}
                   <a href="tel:206-555-0100" className="text-gray-900 font-bold hover:underline">
@@ -82,7 +82,7 @@ export default function StickyCTA() {
                   setIsModalOpen(false);
                   document.querySelector('#contact-form')?.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className="w-full bg-[#AAF0D1] hover:bg-[#99DFC0] text-gray-900 font-bold py-4 px-8 rounded-lg transition-all duration-300 transform hover:scale-[1.02]"
+                className="w-full bg-emerald-500 hover:bg-emerald-600 text-gray-900 font-bold py-4 px-8 rounded-lg transition-all duration-300 transform hover:scale-[1.02]"
               >
                 Go to Contact Form
               </button>
