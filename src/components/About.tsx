@@ -53,9 +53,9 @@ export default function About() {
                   The Clinical Edge
                 </h3>
                 <p className="leading-relaxed mb-3">
-                  <strong>Orthopedic Residency</strong> at University of Washington
+                  <strong>Orthopedic PT Residency</strong> at the University of Washington
                   <br />
-                  <strong>Board-Certified OCS Candidate</strong>
+                  <strong>Orthopedic Board-Certified Specialist</strong>
                 </p>
                 <div className="flex flex-wrap gap-2 mt-4">
                   <div className="backdrop-blur-md bg-[#AAF0D1]/20 px-3 py-1.5 rounded-full border border-[#AAF0D1]/40 flex items-center gap-2">
