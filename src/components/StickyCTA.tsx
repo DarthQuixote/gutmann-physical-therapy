@@ -71,8 +71,8 @@ export default function StickyCTA() {
               <div className="p-6 bg-emerald-500/10 rounded-xl border border-emerald-500/30">
                 <p className="text-center text-gray-700">
                   <strong>Ready to book?</strong> Contact via the form below or call{' '}
-                  <a href="tel:206-555-0100" className="text-gray-900 font-bold hover:underline">
-                    (206) ###-####
+                  <a href="tel:+12064527688" className="text-gray-900 font-bold hover:underline">
+                    (206) 452-7688
                   </a>
                 </p>
               </div>

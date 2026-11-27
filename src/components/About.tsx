@@ -3,78 +3,78 @@ import Rainier from '../assets/Rainier.jpeg';
 
 export default function About() {
   return (
-    <section id="about" className="py-24 px-4 md:px-8 bg-slate-950 text-white">
+    <section className="py-24 px-4 md:px-8 bg-gray-50">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="relative">
-            <div className="aspect-[3/4] rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl shadow-black/30">
+            <div className="aspect-[3/4] rounded-2xl overflow-hidden">
               <img
                 src={Rainier}
                 alt="Running athlete near Mt. Rainier"
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -bottom-6 -right-6 rounded-3xl bg-[#0f172a]/95 p-6 border border-white/10 shadow-2xl shadow-black/40 max-w-xs">
-              <p className="text-sm font-semibold text-white">Completed Full Ironman</p>
-              <p className="text-xs text-gray-400 mt-1">Half-Ironman Complete | Summited Mt. Rainier</p>
+            <div className="absolute -bottom-6 -right-6 backdrop-blur-md bg-white/80 p-6 rounded-xl border border-gray-200 shadow-xl max-w-xs">
+              <p className="text-sm font-semibold text-gray-900">Completed Full Ironman</p>
+              <p className="text-xs text-gray-600 mt-1">Half-Ironman Complete | Summited Mt. Rainier</p>
             </div>
           </div>
 
           <div>
-            <h2 className="text-5xl md:text-6xl font-bold mb-6 text-white">
-              Meet your physical therapist
+            <h2 className="text-5xl md:text-6xl font-bold mb-6 text-gray-900">
+              The Local Expert
             </h2>
 
-            <div className="space-y-6 text-gray-300">
-              <div className="rounded-3xl bg-white/5 p-6 border border-white/10 backdrop-blur-xl">
-                <h3 className="font-bold text-lg mb-2 text-white flex items-center gap-2">
+            <div className="space-y-6 text-gray-700">
+              <div className="backdrop-blur-sm bg-white p-6 rounded-xl border border-gray-200">
+                <h3 className="font-bold text-lg mb-2 text-gray-900 flex items-center gap-2">
                   <Mountain className="w-5 h-5 text-[#AAF0D1]" />
                   The Roots
                 </h3>
-                <p className="leading-relaxed text-gray-300">
-                  Born and raised in Washington State, deeply connected to the Pacific Northwest outdoor lifestyle and athlete community.
+                <p className="leading-relaxed">
+                  Born and raised in Washington State, deeply connected to the Pacific Northwest outdoor lifestyle.
                 </p>
               </div>
 
-              <div className="rounded-3xl bg-white/5 p-6 border border-white/10 backdrop-blur-xl">
-                <h3 className="font-bold text-lg mb-2 text-white flex items-center gap-2">
+              <div className="backdrop-blur-sm bg-white p-6 rounded-xl border border-gray-200">
+                <h3 className="font-bold text-lg mb-2 text-gray-900 flex items-center gap-2">
                   <Award className="w-5 h-5 text-[#AAF0D1]" />
-                  The Training
+                  The Academics
                 </h3>
-                <p className="leading-relaxed text-gray-300">
+                <p className="leading-relaxed">
                   <strong>B.S. in Physiology</strong> from University of Arizona
                   <br />
                   <strong>Doctor of Physical Therapy</strong> from High Point University, NC
                 </p>
               </div>
 
-              <div className="rounded-3xl bg-white/5 p-6 border border-white/10 backdrop-blur-xl">
-                <h3 className="font-bold text-lg mb-2 text-white">
+              <div className="backdrop-blur-sm bg-white p-6 rounded-xl border border-gray-200">
+                <h3 className="font-bold text-lg mb-2 text-gray-900">
                   The Clinical Edge
                 </h3>
-                <p className="leading-relaxed text-gray-300 mb-3">
+                <p className="leading-relaxed mb-3">
                   <strong>Orthopedic Residency</strong> at University of Washington
                   <br />
                   <strong>Board-Certified OCS Candidate</strong>
                 </p>
                 <div className="flex flex-wrap gap-2 mt-4">
-                  <div className="rounded-full border border-[#AAF0D1]/30 bg-[#AAF0D1]/10 px-3 py-1.5 text-sm text-white">
-                    <Bike className="inline-block w-4 h-4 text-[#AAF0D1] mr-2" />
-                    Bike Fit Expert
+                  <div className="backdrop-blur-md bg-[#AAF0D1]/20 px-3 py-1.5 rounded-full border border-[#AAF0D1]/40 flex items-center gap-2">
+                    <Bike className="w-4 h-4 text-[#AAF0D1]" />
+                    <span className="text-sm font-medium text-gray-900">Bike Fitting Certified</span>
                   </div>
-                  <div className="rounded-full border border-[#AAF0D1]/30 bg-[#AAF0D1]/10 px-3 py-1.5 text-sm text-white">
-                    <Award className="inline-block w-4 h-4 text-[#AAF0D1] mr-2" />
-                    TPI Level 1
+                  <div className="backdrop-blur-md bg-[#AAF0D1]/20 px-3 py-1.5 rounded-full border border-[#AAF0D1]/40 flex items-center gap-2">
+                    <Award className="w-4 h-4 text-[#AAF0D1]" />
+                    <span className="text-sm font-medium text-gray-900">TPI Level 1</span>
                   </div>
                 </div>
               </div>
 
-              <div className="rounded-3xl bg-white/5 p-6 border border-white/10 backdrop-blur-xl">
-                <h3 className="font-bold text-lg mb-2 text-white">
-                  The Athlete Perspective
+              <div className="backdrop-blur-sm bg-white p-6 rounded-xl border border-gray-200">
+                <h3 className="font-bold text-lg mb-2 text-gray-900">
+                  The Athlete (Walking the Walk)
                 </h3>
-                <p className="leading-relaxed text-gray-300">
-                  Recently completed a Full Ironman and stays active as a golfer, hiker, and endurance athlete. That perspective informs every plan.
+                <p className="leading-relaxed">
+                  Recently finished a Full Ironman. Avid golfer, hiker, and outdoor enthusiast who understands the demands of performance from personal experience.
                 </p>
               </div>
             </div>

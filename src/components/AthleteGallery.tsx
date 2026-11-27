@@ -50,7 +50,6 @@ const athletes: AthleteCard[] = [
 ];
 
 export default function AthleteGallery() {
-    const [hoveredId, setHoveredId] = useState<string | null>(null);
     const [selectedAthlete, setSelectedAthlete] = useState<string | null>(null);
 
     return (
@@ -74,8 +73,6 @@ export default function AthleteGallery() {
                             <article
                                 key={athlete.id}
                                 onClick={() => setSelectedAthlete(athlete.id)}
-                                onMouseEnter={() => setHoveredId(athlete.id)}
-                                onMouseLeave={() => setHoveredId(null)}
                                 className="group overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 shadow-2xl shadow-black/20 transition-transform duration-500 hover:-translate-y-1"
                             >
                                 <div className="relative aspect-[4/5] overflow-hidden">
