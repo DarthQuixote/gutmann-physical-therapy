@@ -61,7 +61,7 @@ export default function AthleteGallery() {
                             Performance PT services
                         </p>
                         <h2 className="mt-4 text-5xl md:text-6xl font-bold">
-                            Clinical physical therapy pathways built for athletes.
+                            Clinical physical therapy pathways built for optimizing your performance.
                         </h2>
                         <p className="mt-4 text-lg text-gray-300">
                             Therapy that integrates sport-specific assessment, injury recovery, and performance planning so you can return stronger.

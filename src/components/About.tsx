@@ -1,4 +1,4 @@
-import { Award, Bike, Mountain } from 'lucide-react';
+import { Award, Mountain } from 'lucide-react';
 import Rainier from '../assets/Rainier.jpeg';
 
 export default function About() {
@@ -57,16 +57,6 @@ export default function About() {
                   <br />
                   <strong>Orthopedic Board-Certified Specialist</strong>
                 </p>
-                <div className="flex flex-wrap gap-2 mt-4">
-                  <div className="backdrop-blur-md bg-[#AAF0D1]/20 px-3 py-1.5 rounded-full border border-[#AAF0D1]/40 flex items-center gap-2">
-                    <Bike className="w-4 h-4 text-[#AAF0D1]" />
-                    <span className="text-sm font-medium text-gray-900">Bike Fitting Certified</span>
-                  </div>
-                  <div className="backdrop-blur-md bg-[#AAF0D1]/20 px-3 py-1.5 rounded-full border border-[#AAF0D1]/40 flex items-center gap-2">
-                    <Award className="w-4 h-4 text-[#AAF0D1]" />
-                    <span className="text-sm font-medium text-gray-900">TPI Level 1</span>
-                  </div>
-                </div>
               </div>
 
               <div className="backdrop-blur-sm bg-white p-6 rounded-xl border border-gray-200">
