@@ -15,17 +15,17 @@ interface AthleteCard {
 const athletes: AthleteCard[] = [
     {
         id: "golf",
-        title: "GOLF",
-        goal: "Regain control of your swing with pain-free movement.",
+        title: "Golf Performance Assessment",
+        goal: "Meet with TPI Certified Specialist.",
         credentials:
-            "Golf-specific physical therapy, core stability, and L5-S1 protection for consistent, injury-resistant distance.",
+            "Leave with a personalized plan to optimize your golf performance following swing speed and launch data assesment as well as a mobility and strength assessment.",
         imageUrl:
             "https://images.pexels.com/photos/1409006/pexels-photo-1409006.jpeg?auto=compress&cs=tinysrgb&w=800",
     },
     {
         id: "run",
         title: "RUN",
-        goal: "Move through your next run with less pain and more power.",
+        goal: "Move through your next run with less pain and more efficiency.",
         credentials:
             "Running rehab, gait and strength coaching by a sports physical therapist to keep you moving farther and faster.",
         imageUrl: IronFinish,
@@ -33,9 +33,9 @@ const athletes: AthleteCard[] = [
     {
         id: "bike",
         title: "BIKE",
-        goal: "Ride stronger with better position and less strain.",
+        goal: "Increase your cycling efficiency.",
         credentials:
-            "Cycling-focused physical therapy plus fit-informed movement coaching for improved comfort and performance.",
+            "Address your posture on the bike with an inhenent understanding of biomechanics and bike fitting to ensure maximal output.",
         imageUrl: Cycle,
     },
     {
@@ -58,13 +58,13 @@ export default function AthleteGallery() {
                 <div className="max-w-7xl mx-auto">
                     <div className="mb-16 max-w-3xl">
                         <p className="text-sm uppercase tracking-[0.3em] text-[#AAF0D1]">
-                            Performance PT services
+                            What Specialized Care Looks Like
                         </p>
                         <h2 className="mt-4 text-5xl md:text-6xl font-bold">
-                            Clinical physical therapy pathways built for optimizing your performance.
+                            How Trident Will Benefit You
                         </h2>
                         <p className="mt-4 text-lg text-gray-300">
-                            Therapy that integrates sport-specific assessment, injury recovery, and performance planning so you can return stronger.
+                            Every service is designed to help you meet your goals. Everything starts with what you need and then developing a plan to get your body ready to perform.
                         </p>
                     </div>
 
