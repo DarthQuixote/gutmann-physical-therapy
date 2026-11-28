@@ -11,21 +11,48 @@ export default function ContactForm() {
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setSubmitError(null);
 
-    await new Promise((resolve) => setTimeout(resolve, 1000));
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/andrewg@tridentperformancept.com', {
+        method: 'POST',
+        headers: {
+          Accept: 'application/json',
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          ...formData,
+          _replyto: formData.email,
+          _subject: 'New contact form submission - Trident Performance PT',
+        }),
+      });
+      const result: unknown = await response.json();
+      const accepted =
+        typeof result === 'object' &&
+        result !== null &&
+        'success' in result &&
+        (result.success === true || result.success === 'true');
 
-    console.log('Form submitted:', formData);
-    setSubmitted(true);
-    setIsSubmitting(false);
+      if (!response.ok || !accepted) {
+        throw new Error('The email service did not accept your message. Please try again.');
+      }
 
-    setTimeout(() => {
-      setSubmitted(false);
+      setSubmitted(true);
       setFormData({ name: '', email: '', sport: '', goal: '' });
-    }, 3000);
+
+      setTimeout(() => {
+        setSubmitted(false);
+      }, 5000);
+    } catch {
+      setSubmitError('Your message could not be sent. Please try again or call (206) 452-7688.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -54,7 +81,9 @@ export default function ContactForm() {
                 <Send className="w-8 h-8 text-gray-900" />
               </div>
               <h3 className="text-2xl font-bold text-white mb-2">Message Sent!</h3>
-              <p className="text-gray-300">We'll be in touch shortly to discuss your performance goals.</p>
+              <p className="text-gray-300">
+                Your message was submitted. First-time submissions may need site-owner activation before email delivery.
+              </p>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-6">
@@ -116,6 +145,9 @@ export default function ContactForm() {
                 <label htmlFor="goal" className="block text-sm font-medium text-white mb-2">
                   Primary Goal / Current Limitation
                 </label>
+                <p className="mb-2 text-sm text-gray-400">
+                  Please avoid sharing confidential medical details through this form.
+                </p>
                 <textarea
                   id="goal"
                   name="goal"
@@ -127,6 +159,12 @@ export default function ContactForm() {
                   placeholder="Tell us about your goals or what's holding you back..."
                 />
               </div>
+
+              {submitError && (
+                <p role="alert" className="text-sm text-red-300">
+                  {submitError}
+                </p>
+              )}
 
               <button
                 type="submit"
