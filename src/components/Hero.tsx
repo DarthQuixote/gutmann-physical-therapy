@@ -101,7 +101,7 @@ export default function Hero() {
         </div>
 
         <div className="mt-16 grid gap-4 sm:grid-cols-3">
-          {['DPT', 'OCS Candidate', 'CSCS', 'TPI Medical Level 2'].map((badge) => (
+          {['DPT', 'Board Certified Specialist', 'CSCS', 'TPI Medical Level 2'].map((badge) => (
             <div key={badge} className="rounded-full border border-white/10 bg-white/5 px-4 py-3 text-center text-sm text-gray-200">
               {badge}
             </div>
