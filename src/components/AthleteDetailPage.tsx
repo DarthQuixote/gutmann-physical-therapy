@@ -13,10 +13,6 @@ interface AthleteDetail {
         description: string;
     }[];
     commonIssues: string[];
-    testimonial?: {
-        quote: string;
-        author: string;
-    };
 }
 
 const athleteDetails: Record<string, AthleteDetail> = {
@@ -66,11 +62,6 @@ const athleteDetails: Record<string, AthleteDetail> = {
             "Weak core stability",
             "Shoulder mobility restrictions",
         ],
-        testimonial: {
-            quote:
-                "After working with the team, my swing speed increased by 12 mph and my back pain completely disappeared. I'm confident playing 36 holes without discomfort.",
-            author: "Mike H., Scratch Golfer",
-        },
     },
     run: {
         id: "run",
@@ -118,11 +109,6 @@ const athleteDetails: Record<string, AthleteDetail> = {
             "Hip impingement",
             "Achilles tendinopathy",
         ],
-        testimonial: {
-            quote:
-                "I was sidelined for 6 months with knee pain. In 8 weeks of targeted PT, I was back to running marathons pain-free.",
-            author: "Sarah J., Marathon Runner",
-        },
     },
     bike: {
         id: "bike",
@@ -336,18 +322,6 @@ export default function AthleteDetailPage({
                             ))}
                         </div>
                     </div>
-
-                    {/* Testimonial */}
-                    {athlete.testimonial && (
-                        <div className="mb-16 bg-gradient-to-r from-[#AAF0D1]/20 to-blue-50 p-8 rounded-lg border-l-4 border-[#AAF0D1]">
-                            <p className="text-lg italic text-gray-700 mb-4">
-                                "{athlete.testimonial.quote}"
-                            </p>
-                            <p className="font-semibold text-gray-900">
-                                — {athlete.testimonial.author}
-                            </p>
-                        </div>
-                    )}
 
                     {/* CTA Section */}
                     <div className="bg-gray-900 text-white p-8 md:p-12 rounded-lg text-center">

@@ -6,7 +6,10 @@ export default function About() {
     <section id="about" className="py-24 px-4 md:px-8 bg-gray-50">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div className="relative">
+          <div>
+            <h2 className="text-5xl md:text-6xl font-bold mb-6 text-gray-900">
+              The Local Expert
+            </h2>
             <div className="aspect-[3/4] rounded-2xl overflow-hidden">
               <img
                 src={Rainier}
@@ -14,17 +17,9 @@ export default function About() {
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -bottom-6 -right-6 backdrop-blur-md bg-white/80 p-6 rounded-xl border border-gray-200 shadow-xl max-w-xs">
-              <p className="text-sm font-semibold text-gray-900">Completed Full Ironman</p>
-              <p className="text-xs text-gray-600 mt-1">Half-Ironman Complete | Summited Mt. Rainier</p>
-            </div>
           </div>
 
           <div>
-            <h2 className="text-5xl md:text-6xl font-bold mb-6 text-gray-900">
-              The Local Expert
-            </h2>
-
             <div className="space-y-6 text-gray-700">
               <div className="backdrop-blur-sm bg-white p-6 rounded-xl border border-gray-200">
                 <h3 className="font-bold text-lg mb-2 text-gray-900 flex items-center gap-2">
