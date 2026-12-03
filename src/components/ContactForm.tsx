@@ -135,8 +135,8 @@ export default function ContactForm() {
                 >
                   <option value="" className="bg-gray-900">Select your primary sport</option>
                   <option value="golf" className="bg-gray-900">Golf</option>
-                  <option value="run" className="bg-gray-900">Running</option>
-                  <option value="bike" className="bg-gray-900">Cycling</option>
+                  <option value="run" className="bg-gray-900">Endurance</option>
+                  <option value="bike" className="bg-gray-900">Strength</option>
                   <option value="other" className="bg-gray-900">Other</option>
                 </select>
               </div>

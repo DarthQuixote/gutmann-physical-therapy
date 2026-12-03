@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Calendar, X } from 'lucide-react';
-import Cycle from '../assets/Cycle.JPG';
 
 export default function StickyCTA() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -32,22 +31,13 @@ export default function StickyCTA() {
               <X className="w-6 h-6" />
             </button>
 
-            <div className="flex items-start gap-6 mb-8">
-              <div className="w-20 h-20 rounded-full bg-gray-200 overflow-hidden flex-shrink-0">
-                <img
-                  src={Cycle}
-                  alt="Cyclist riding a road bike"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">
-                  Schedule Your Performance Audit
-                </h3>
-                <p className="text-gray-600">
-                  Let's discuss your goals and create a personalized plan to optimize your performance and prevent injuries.
-                </p>
-              </div>
+            <div className="mb-8">
+              <h3 className="text-2xl font-bold text-gray-900 mb-2">
+                Schedule Your Performance Audit
+              </h3>
+              <p className="text-gray-600">
+                Let's discuss your goals and create a personalized plan to optimize your performance and prevent injuries.
+              </p>
             </div>
 
             <div className="space-y-4">
